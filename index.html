@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h2>The Geometrizer</h2>
+  <p id="output"></p>
+
+  <script>
+    let radius = 20;
+
+    let pi = 3.142;
+
+    let circumference = 2 * pi * radius;
+
+    let area = pi * radius * radius;
+
+    document.getElementById("output").innerHTML =
+      "Radius of a circle: " + radius + "<br>" +
+      "The circumference is: " + circumference + "<br>" +
+      "The area is: " + area;
+  </script>
+
+</body>
+</html>
